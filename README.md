@@ -1,68 +1,70 @@
 # SwiftCraft Launcher Homebrew Tap
 
-Official Homebrew Tap for SwiftCraft Launcher - A modern Minecraft launcher for macOS built with SwiftUI.
+The official Homebrew Tap for [Swift Craft Launcher](https://github.com/suhang12332/Swift-Craft-Launcher), a modern Minecraft launcher for macOS built with SwiftUI.
+
+## Features
+
+- One-command installation via Homebrew Cask
+- Native builds for Apple Silicon and Intel Macs
+- Automatic updates with `brew upgrade`
+- Complete cleanup of app data with `--zap`
+- Version tracking via GitHub releases
 
 ## Installation
 
-### Quick Install
 ```bash
 brew install --cask suhang12332/swiftcraftlauncher/swift-craft-launcher
 ```
 
-### Add Tap First
+Or add the tap first:
+
 ```bash
 brew tap suhang12332/swiftcraftlauncher
 brew install --cask swift-craft-launcher
 ```
 
-## System Requirements
-
-- macOS 14.0 (Sonoma) or later
-- Apple Silicon (M1/M2/M3/M4) or Intel processor
-
-## Supported Architectures
-
-The Cask automatically detects your system architecture:
-- **Apple Silicon**: Downloads ARM64 optimized version
-- **Intel**: Downloads x86_64 compatible version
-
 ## Management
 
-### Update
+Update:
+
 ```bash
 brew update
 brew upgrade --cask swift-craft-launcher
 ```
 
-### Uninstall
-```bash
-# Standard uninstall
-brew uninstall --cask swift-craft-launcher
+Uninstall:
 
-# Complete removal (including user data)
+```bash
+brew uninstall --cask swift-craft-launcher
+```
+
+Uninstall and remove all user data:
+
+```bash
 brew uninstall --zap --cask swift-craft-launcher
 ```
 
-### Remove Tap
+Remove the tap:
+
 ```bash
 brew untap suhang12332/swiftcraftlauncher
 ```
 
-## What Gets Cleaned Up
+## Cleanup Paths
 
-When using `--zap`, the following locations are cleaned:
+When using `--zap`, the following locations are removed:
+
 - `~/Library/Application Support/Swift Craft Launcher`
 - `~/Library/Caches/com.su.code.SwiftCraftLauncher`
 - `~/Library/Logs/Swift Craft Launcher`
 - `~/Library/Preferences/com.su.code.SwiftCraftLauncher.plist`
 - `~/Library/Saved Application State/com.su.code.SwiftCraftLauncher.savedState`
 
-## Links
+## Requirements
 
-- **Main Project**: [Swift-Craft-Launcher](https://github.com/suhang12332/Swift-Craft-Launcher)
-- **Website**: [SwiftCraft Launcher](https://suhang12332.github.io/swift-craft-launcher-web.github.io/)
-- **Issues**: Report issues in the [main repository](https://github.com/suhang12332/Swift-Craft-Launcher/issues)
+- macOS 14.0 (Sonoma) or later
+- Apple Silicon or Intel processor
 
 ## License
 
-This Homebrew Tap follows the same license as the main project: AGPL v3.0
+AGPL-3.0. This tap follows the same license as the main project.
