@@ -1,14 +1,14 @@
 cask "swift-craft-launcher" do
-  version "1.3.9"
+  version "1.4.0"
 
   arch arm: "arm64", intel: "x86-64"
 
   on_arm do
-    sha256 "51459c7f4bf2794b678c62eaeea6861e0fc82ec7088ab9fac0aaa15b19bfa150"
+    sha256 "dd1153a769fbc2a222f2bb480967f4091e4de2f8ed647f327bfebf560fab9e6d"
   end
 
   on_intel do
-    sha256 "e7b9bd4559fd74df09e9fd89bd838e73647956b375a0f7df314795d7a68a8985"
+    sha256 "05bac9fd22e6fa6582c254e21cf3e019f17cc795c157b112e292ca7a503bba26"
   end
 
   url "https://github.com/suhang12332/Swift-Craft-Launcher/releases/download/#{version}/Swift-Craft-Launcher-#{arch}-#{version}.dmg"
