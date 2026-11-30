@@ -1,15 +1,17 @@
 cask "swift-craft-launcher" do
-  version "1.2.2"
+  version "1.3.9"
+
+  arch arm: "arm64", intel: "x86-64"
 
   on_arm do
-    sha256 :no_check
-    url "https://github.com/suhang12332/Swift-Craft-Launcher/releases/download/#{version}/Swift-Craft-Launcher-arm64-#{version}.dmg"
+    sha256 "51459c7f4bf2794b678c62eaeea6861e0fc82ec7088ab9fac0aaa15b19bfa150"
   end
 
   on_intel do
-    sha256 :no_check
-    url "https://github.com/suhang12332/Swift-Craft-Launcher/releases/download/#{version}/Swift-Craft-Launcher-x86-64-#{version}.dmg"
+    sha256 "e7b9bd4559fd74df09e9fd89bd838e73647956b375a0f7df314795d7a68a8985"
   end
+
+  url "https://github.com/suhang12332/Swift-Craft-Launcher/releases/download/#{version}/Swift-Craft-Launcher-#{arch}-#{version}.dmg"
 
   name "Swift Craft Launcher"
   desc "Modern Minecraft launcher for macOS built with SwiftUI"
@@ -19,6 +21,8 @@ cask "swift-craft-launcher" do
     url :url
     strategy :github_latest
   end
+
+  auto_updates true
 
   depends_on macos: :sonoma
 
